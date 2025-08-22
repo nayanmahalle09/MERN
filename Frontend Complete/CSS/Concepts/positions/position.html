@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Position Example</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+    }
+
+    .container {
+      margin: 40px;
+      border: 4px solid black;
+      padding: 20px;
+      position: relative;
+      height: 2000px;
+    }
+
+    img {
+      border: 2px solid red;
+      margin: 20px;
+    }
+
+    /* Sticky: behaves like relative until scroll, then sticks at top: 200px */
+    .sticky-img {
+      position: sticky;
+      top: 200px;
+    }
+
+    /* Relative: moves 100px from its normal place */
+    .relative-img {
+      position: relative;
+      top: 100px;
+    }
+
+    /* Fixed: always visible on screen at top-left */
+    .fixed-img {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 1000;
+    }
+
+    /* Normal image (static positioning) */
+    .static-img {
+      position: static;
+    }
+
+    .container2 {
+      background-color: rgb(83, 113, 97);
+      height: 2000px;
+      padding: 40px;
+    }
+
+    /* Sticky image in 2nd container */
+    .sticky-second {
+      position: sticky;
+      top: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="img1.jpg" alt="Sticky Image" class="sticky-img" height="200" width="200" />
+    <img src="img2.webp" alt="Relative Image" class="relative-img" height="200" width="200" />
+    <img src="img3.jpeg" alt="Fixed Image" class="fixed-img" height="200" width="200" />
+    <img src="img4.jpg" alt="Static Image" class="static-img" height="200" width="200" />
+  </div>
+
+  <div class="container2">
+    <img src="img1.jpg" alt="Sticky in Second Container" class="sticky-second" height="200" width="200" />
+  </div>
+
+</body>
+</html>

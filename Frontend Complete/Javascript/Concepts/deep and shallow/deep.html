@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+</head>
+<body>
+    <script>
+        
+        //Method 1
+        console.log("This is the method1");
+        let obj1={name:"Nayan",
+        address:{
+            city:"Warud",
+            state:"Maharashtra"
+        }
+    };
+        let obj2=JSON.parse(JSON.stringify(obj1));
+        obj2.address.city="Morshi";
+        console.log(obj2.address.city);
+        console.log(obj1.address.city);
+
+
+     //Method 2
+
+     
+     console.log("This is the method2");
+
+     let obj3={name:"peter",
+        address:{
+                city:"Warud",
+                state:"Maharashtra"
+
+        },
+        getData:function(){
+            return"All the Data is here";
+        }
+     };
+
+     
+     let obj4=_. cloneDeep(obj3);
+
+     obj4.address.state="UP";
+     console.log(obj4);
+     console.log(obj3);
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

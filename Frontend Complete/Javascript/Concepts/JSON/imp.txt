@@ -1,0 +1,34 @@
+This is how RAW JSON looks alike:
+
+
+{
+  "name": "Nayan",
+  "age": 23,
+  "address": {
+    "city": "Warud",
+    "state": "MH"
+  }
+}
+
+
+
+🔁 What does stringified JSON look like?
+
+
+'{"name":"Nayan","age":23,"address":{"city":"Warud","state":"MH"}}'
+
+
+
+
+Use Case	                What You Do                                  Format
+Display/debug in JS	    console.log(object)	                            Raw JSON
+
+Send to server	          JSON.stringify(object)	                    Stringified
+
+Save in localStorage	localStorage.setItem
+                        ("key", JSON.stringify(obj))	                Stringified
+
+Receive from        response.json() → gives usable object	        First stringified, 
+                                                                        then parsed 
+
+

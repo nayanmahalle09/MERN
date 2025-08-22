@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Measurement</title>
+</head>
+<body>
+    <script>
+
+        let t1 = performance.now(); // Start time
+
+        function fetchUser() {
+            return new Promise((resolve) => {  
+                setTimeout(() => {
+                    console.log("User fetched");
+                    resolve();  
+                }, 3000);
+            });
+        }
+
+        function fetchPosts() {
+            return new Promise((resolve) => {  
+                setTimeout(() => {
+                    console.log("Posts fetched");
+                    resolve();  
+                }, 1000);
+            });
+        }
+
+        function fetchComments() {
+            return new Promise((resolve) => { 
+                setTimeout(() => {
+                    console.log("Comments fetched");
+                    resolve();  
+                }, 5000);
+            });
+        }
+
+        // Execute all functions in parallel and measure the total time
+        Promise.all([fetchUser(), fetchPosts(), fetchComments()])
+            .then(() => {
+                console.log("All tasks completed!");
+                let t2 = performance.now(); // Correctly measure after all promises resolve
+                console.log("Execution time:", (t2 - t1), "ms"); // Correct placement
+            });
+
+    </script>
+</body>
+</html>

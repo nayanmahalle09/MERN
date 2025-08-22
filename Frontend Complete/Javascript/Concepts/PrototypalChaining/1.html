@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Parent object (Prototype)
+let animal = {
+    canEat: true,
+    makeSound: function() {
+        console.log("Animal makes a sound");
+    }
+};
+
+// Child object (Inheriting from animal)
+let dog = {
+    breed: "Labrador",
+    __proto__: animal // Linking dog to animal
+};
+
+// Grandchild object (Inheriting from dog)
+let puppy = {
+    age: 1,
+    __proto__: dog // Linking puppy to dog
+};
+
+// Accessing properties
+console.log(puppy.breed); // ✅ "Labrador" (Found in dog)
+console.log(puppy.canEat); // ✅ true (Inherited from animal)
+puppy.makeSound(); // ✅ "Animal makes a sound" (Found in animal)
+
+console.log(puppy.__proto__);
+console.log(animal.__proto__)
+
+    </script>
+</body>
+</html>

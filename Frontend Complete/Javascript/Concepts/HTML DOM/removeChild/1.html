@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        <div class="div2">
+            I am div2 inside the div 1
+        </div>
+    </div>
+    <script>
+        let myDiv1=document.getElementsByClassName("div1")[0];
+        let myDiv2=document.getElementsByClassName("div2")[0];
+        myDiv1.removeChild(myDiv2);
+        console.log(myDiv1);
+    </script>
+</body>
+</html>

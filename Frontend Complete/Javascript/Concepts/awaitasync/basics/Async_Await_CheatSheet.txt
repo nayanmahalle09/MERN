@@ -1,0 +1,52 @@
+
+Async/Await Behavior Cheat Sheet
+
+🔸 Basic Behaviors of Async Function
+
+1. return value
+   → Returns a resolved Promise with that value.
+   (Same as Promise.resolve(value))
+   ✔️ Example: return "Hello" → resolves with "Hello"
+
+2. return Promise.resolve(value)
+   → Resolves the function with the value directly.
+   ✔️ Example: return Promise.resolve(42)
+
+3. throw error
+   → Function returns a rejected Promise with that error.
+   ❌ Example: throw new Error("Oops")
+
+4. return Promise.reject(reason)
+   → Immediately returns a rejected Promise.
+   ❌ Example: return Promise.reject("Failed")
+
+5. return with nothing
+   → Returns a resolved Promise with undefined.
+   ✔️ Example: async function fn() {}
+
+🔸 Await Behavior
+
+6. await Promise.resolve(value)
+   → Waits, then continues with the resolved value.
+   ✔️ Example:
+     const result = await Promise.resolve("✅");
+
+7. await Promise.reject(reason)
+   → Throws and exits the function unless caught.
+   ❌ You should use try...catch.
+
+8. await non-Promise value
+   → Automatically wrapped in a Promise.
+   ✔️ Example:
+     await 5         // becomes await Promise.resolve(5)
+     await "Nayan"   // becomes await Promise.resolve("Nayan")
+
+9. return await something()
+   → Waits and returns its result. If it throws, the whole async function rejects.
+   ❗ Use only if you need to try...catch around it inside.
+
+🔸 Notes
+
+- Every async function always returns a Promise, even if you return a simple value.
+- If an error is thrown inside an async function, it becomes a rejected Promise.
+- Use await only inside async functions (or top-level in supported environments like modules or browsers).

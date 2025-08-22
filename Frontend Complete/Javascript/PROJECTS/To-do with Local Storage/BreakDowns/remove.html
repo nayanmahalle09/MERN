@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Remove Example</title>
+</head>
+<body>
+
+  <div id="box">
+    <p>This is a paragraph.</p>
+    <button id="remove-btn">Remove Paragraph</button>
+  </div>
+
+  <script>
+    const removeBtn = document.getElementById("remove-btn");
+
+    removeBtn.addEventListener("click", () => {
+      const paragraph = document.querySelector("p");  // select the <p> inside #box
+      paragraph.remove();  // remove it from the DOM
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Index Of uses strict equality === thats why objects dont work in it as they are of refernce datatypes
+        let array1=["Nayan",2,4,6,7,{name:"Nayan"}];
+        console.log(array1.indexOf({name:"Nayan"}));
+
+        //Solution
+
+        let obj = { name: "Nayan" };
+        let array2= ["Nayan", 2, 4, 6, 7, obj]; // Store the same object in the array
+        console.log(array2.indexOf(obj)); // Output: 5 (because now it's the same reference)
+    </script>
+</body>
+</html>

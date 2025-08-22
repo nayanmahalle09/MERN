@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let user = {
+    name: "Piyush",
+    age: 24,
+    getDetails() { // <-- normal function (has its own this = user)
+        const nestedArrow = () => { 
+            console.log(this.name); // <-- arrow function (takes this from getDetails)
+        };
+        nestedArrow(); // call arrow function
+    }
+};
+
+user.getDetails(); // Output: Piyush
+
+//nestedArrow is an arrow function → it doesn’t have its own this.
+// So it inherits this from the surrounding function — and the surrounding function is getDetails().
+// getDetails() is a normal function, and when called as user.getDetails(), its this is user.
+// So arrow function happily uses this = user.
+// Result ➔ this.name = "Piyush" ✅
+
+    </script>
+</body>
+</html>

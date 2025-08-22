@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="firstClass secondClass" id="para">Hello World</p>
+
+    <script>
+        let element=document.getElementById("para");
+
+        //Here you can see that className treats class as single string and classList treats class as a list of seperate names
+        console.log("Orginal Class List:",element.classList);
+        console.log("Orginal Class Name:",element.className);
+
+        element.classList.add("thirdClass");
+        console.log("Adding class:",element.classList);
+
+        element.classList.remove("secondClass");
+        console.log("Removing class:",element.classList);
+
+        element.classList.toggle("thirdClass");
+        console.log("After Toggling thirdClass which is present:",element.classList);
+        
+        element.classList.toggle("secondClass");
+        console.log("After Toggling secondClass which is not present:",element.classList);
+    </script>
+</body>
+</html>

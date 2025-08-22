@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para" style="color:rgb(212, 13, 26); background-color:beige;"> Hello World</p>
+    <script>
+        let element=document.getElementById("para");
+        element.setAttribute("style","background-color: bisque");
+        // element.style.backgroundColor="white";
+        console.log(element.style);
+
+        //Here we can see that setAttribute completely removes styles property from the root we are also not seeing text color,So it is advised to use style and CSS Text property to manipulate style property if the CSS
+    </script>
+</body>
+</html>

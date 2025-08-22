@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        I am div1
+    </div>
+
+    <div class="div2">
+        I am div2
+    </div>
+
+    <script>
+        //let newElement = document.createElement("div"); 
+        // newElement.outerHTML = "<p>This is my new Element</p>"; 
+// When you set .outerHTML, it immediately replaces newElement itself in memory.
+// ⚡ So after this line, newElement is gone — it’s replaced in the DOM — but you still think you have it as a variable.
+// That’s why when you try newTag.appendChild(newElement);, it doesn’t behave properly.
+
+//If you want to use outerHTML, you don't create an element and append.
+// Instead, directly modify the element in the DOM.
+
+let div2 = document.getElementsByClassName("div2")[0]; // select div2
+        
+        // We are replacing div2 itself here
+        div2.outerHTML = `
+            <div class="div2">
+                I am div2
+                <p>This is my new Element</p>
+            </div>
+        `;
+
+        console.log(div2);
+
+        //Why we used Template literals
+
+        // 1.With template literals, you can easily write HTML on multiple lines without adding \n manually.
+
+        //2.In normal strings ("" or ''), you would have to join (+) lines manually, which is messy.
+
+        //This is how it will look like
+
+        //div2.outerHTML = "<div class='div2'>" +
+            // "I am div2" +
+            //      "<p>This is my new Element</p>" +
+            //      "</div>";
+    </script>
+</body>
+</html>

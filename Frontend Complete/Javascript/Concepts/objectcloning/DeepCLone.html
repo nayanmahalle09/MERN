@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+</head>
+<body>
+    
+    <script>
+
+
+let obj1={
+    age:23,
+    height:"6feet",
+    weight:71,
+    address:{
+        location:"Pune",
+        Job:"Dev"
+    },
+    getData:()=>{
+        return "Your Data is here";
+    }
+
+};
+
+const obj2 = _.cloneDeep(obj1);
+
+obj1.address.location="Mumbai";
+obj1.age=55;
+
+console.log(obj1);
+console.log(obj2);
+
+
+//Here there is no problem like JSON stringify
+console.log(obj1.getData());
+console.log(obj2.getData());
+    </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Media Queries</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Default Styles (for large screens) */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 20px;
+            background-color: lightgray;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: steelblue;
+            color: white;
+            /* display: flex;
+            align-items: center;
+            justify-content: center; */
+            text-align: center;
+            line-height: 200px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+       /* 📌 Screens 0px - 420px → Hide Container */
+@media (max-width: 420px) {
+    .container { display: none; }
+}
+
+/* 📌 Screens 421px - 649px → Background: Light Red */
+@media (max-width: 649px) {
+    .container { background-color: rgb(162, 67, 104); }
+}
+
+/* 📌 Screens 650px - 859px → Background: Blanchedalmond */
+@media (min-width: 650px) and (max-width: 859px) {
+    .container { background-color: blanchedalmond; }
+}
+
+/* 📌 Screens 860px - 950px → Background: Orange */
+@media (min-width: 860px) and (max-width: 950px) {
+    .container { background-color: rgb(240, 139, 16); }
+}
+
+/* 📌 Screens Above 950px → Default Light Gray (No Need for Media Query) */
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+
+</body>
+</html>

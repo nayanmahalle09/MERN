@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // var name="Nayan"
+        const user={
+            name:"Nayan Mahalle",
+            logMessage(){
+                console.log(this.name);//What is logged here? Ans:(Nayan Mahalle considering no timeout and nothing)
+            },
+        };
+
+        setTimeout(user.logMessage,1000);
+        
+
+    
+    </script>
+</body>
+</html>

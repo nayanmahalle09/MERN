@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-Class Example</title>
+  <style>
+    /* 1. :active - when button is being pressed */
+    button:active {
+      background-color: green;
+      color: white;
+      transform: scale(0.95);
+    }
+
+    /* 2. :focus-visible - shows outline only when focused via keyboard (not mouse) */
+    input:focus-visible {
+      outline: 3px dashed red;
+      background-color: #fff5f5;
+    }
+
+    /* 3. :focus - general focus (triggered by both mouse or keyboard) */
+    textarea:focus {
+      outline: 2px solid blue;
+      background-color: #f0f8ff;
+    }
+
+    /* Extra styling */
+    input, textarea, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <button>Click Me</button><br>
+
+  <input type="text" placeholder="Tab here or click..." /><br>
+
+  <textarea placeholder="Focus me..."></textarea>
+
+</body>
+</html>

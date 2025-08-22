@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Parent constructor function
+function Animal(name) {
+    this.name = name;
+}
+
+// Adding method to prototype
+Animal.prototype.speak = function () {
+    console.log(`${this.name} makes a sound.`);
+};
+
+// Child constructor function
+function Dog(name, breed) {
+    Animal.call(this, name); // Call Parent Constructor
+    this.breed = breed;
+}
+
+// Linking prototypes (Inheritance)
+Dog.prototype = Object.create(Animal.prototype);
+Dog.prototype.constructor=Dog;
+
+
+Dog.prototype.bark = function () {
+    console.log(`${this.name} barks!`);
+};
+
+// Creating an object
+const myDog1 = new Dog("Bruno", "Labrador");
+const myDog2=new Dog("Tiger","German Shephard")
+
+
+console.log(myDog1.__proto__)
+console.log(myDog1.constructor)
+console.log(myDog1 instanceof Dog)
+console.log(myDog1 instanceof Animal)
+console.log(myDog1.constructor===Dog)
+
+
+
+    </script>
+</body>
+</html>

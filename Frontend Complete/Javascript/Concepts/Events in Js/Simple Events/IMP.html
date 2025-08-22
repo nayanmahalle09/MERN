@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Show/Hide Password</title>
+</head>
+<body>
+
+  <input type="password" id="passfield" placeholder="Enter Your Password">
+  <button id="toggleButton" class="show">Show Password</button>
+
+  <script>
+    const pass = document.getElementById("passfield");
+    const button = document.getElementById("toggleButton");
+
+    button.addEventListener("click", function () {
+      button.classList.toggle("show");
+      button.classList.toggle("hide");
+
+      if (button.classList.contains("hide")) {
+        button.textContent = "Hide Password";
+        pass.type = "text";
+      } else {
+        button.textContent = "Show Password";
+        pass.type = "password";
+      }
+    });
+  </script>
+
+</body>
+</html>

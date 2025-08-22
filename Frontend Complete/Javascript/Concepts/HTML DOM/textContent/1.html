@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="mydiv">
+        <p>Hello <span>world</span></p>
+    
+        <p id ="mypara" style="display: none;"> How are you</p>
+
+        <p>This is the child</p>
+      </div>
+      
+      <script>
+        
+        let element1 = document.getElementById("mydiv");
+        console.log( "Here is your innerText:",element1.innerText);
+        console.log("Here is your textContent:",element1.textContent);
+
+        console.log(element1.innerText=("<p>New content of innerText</p>"));
+        console.log(element1.textContent=("<p>New content of textContent</p>"));
+    
+      </script>
+      
+</body>
+</html>

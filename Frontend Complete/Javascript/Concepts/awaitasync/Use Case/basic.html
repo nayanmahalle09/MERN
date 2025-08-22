@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        async function fetchData() {
+            const url = 'https://jsonplaceholder.typicode.com/todos/1';
+            const response = await fetch(url);
+            console.log(response);  // Logs Response object
+
+            const data = await response.json();  // Wait for the Promise to resolve
+            console.log(data);  // Logs the actual JSON data
+        }
+
+        fetchData();
+    </script>
+</body>
+</html>

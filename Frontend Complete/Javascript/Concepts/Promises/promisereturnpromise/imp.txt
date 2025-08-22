@@ -1,0 +1,50 @@
+1. new Promise((resolve, reject) => { ... })
+✅ Returns a Promise
+You manually create a new Promise.
+
+2. Promise.resolve(value)
+✅ Returns a Promise
+Instantly creates a fulfilled Promise.
+
+3. Promise.reject(reason)
+✅ Returns a Promise
+Instantly creates a rejected Promise.
+
+4. Promise.all([...])
+✅ Returns a Promise
+Resolves when all promises succeed, or rejects if any fail.
+
+5. Promise.allSettled([...])
+✅ Returns a Promise
+Always resolves with the status of each input promise, whether fulfilled or rejected.
+
+
+
+❓ After using .then(), is the result still a Promise?
+👉 Yes, absolutely. Every .then() returns a new Promise!
+
+
+
+const p = Promise.resolve("Nayan");
+
+const p2 = p.then((value) => {
+  console.log(value); // "Nayan"
+  return "Mahalle";
+});
+
+
+p is a Promise that resolves with "Nayan".
+
+p2 is also a Promise, created by .then(), and will resolve with "Mahalle".
+
+So, even after .then(), the chain continues with Promises.
+
+Summary:
+Concept	                                Result
+.then()	                       Returns a new Promise
+.catch()	                   Returns a new Promise
+.finally()                     Returns a new Promise
+
+
+So your original promise is not destroyed—instead, a new Promise is formed after every .then().
+

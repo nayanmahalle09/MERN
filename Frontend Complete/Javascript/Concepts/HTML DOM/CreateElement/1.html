@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        I am the DIV1
+
+        <p>
+            I am the para inside DIV1
+        </p>
+    </div>
+
+    <div class="div2">
+        I am the DIV2
+    </div>
+
+<script>
+    let newElement=document.createElement("h1");
+    newElement.textContent="This is newly created H1";
+    console.log(newElement);
+
+// 👉 Right now, it is only created, not inserted into the page.
+// If you want to make it actually appear on the webpage, you have to attach it to an existing element.
+
+    let newTag=document.getElementsByTagName("div")[0];
+    newTag.appendChild(newElement);
+    console.log(newTag);
+</script>
+</body>
+</html>

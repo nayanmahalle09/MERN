@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Show/Hide Password</title>
+</head>
+<body>
+
+    <input type="password" id="passfield" placeholder="Enter Your Password">
+  <button id="toggleButton">Show Password</button>
+
+  <script>
+    let pass=document.getElementById("passfield");
+    let button=document.getElementById("toggleButton");
+
+    button.addEventListener("click",function(){
+        if(pass.type==="password"){
+          pass.type="text";
+          button.textContent="Hide Password"
+        }
+
+        else{
+          pass.type="password";
+          button.textContent="Show Password";
+        }
+    })
+  </script>
+
+</body>
+</html> 
+
+
+<!-- //📦 What is <input type="password"> ?
+// It's just a textbox where you can type your password.
+// But instead of showing what you type (normal letters), it shows dots or asterisks like this:
+// ••••••
+
+// In HTML, input has many different types.
+// Here are some examples:
+
+// Input	Meaning
+// <input type="text">	Normal text box
+// <input type="password">	Text box that hides what you type (shows dots)
+// <input type="email">	For email addresses (validates format)
+// <input type="number">	Only allows numbers
+// <input type="file">	Upload file
+
+//This part:
+// <input type="password" id="passwordInput" placeholder="Enter your password">
+// creates a textbox for password.
+// When user types into it, the text is hidden by dots.
+
+
+// We are changing the type from "password" to "text" dynamically using JavaScript.
+
+// When user clicks the button:
+
+// If input type is "password" ➔ change it to "text" ➔ password becomes visible.
+
+// If input type is "text" ➔ change it back to "password" ➔ password becomes hidden again.
+    </script>
+

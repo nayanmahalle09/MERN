@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let timeoutId = setTimeout(() => {
+        console.log("This will not run");
+    }, 5000);
+    
+    clearTimeout(timeoutId); // Cancels the timeout
+    console.log("Timeout cleared!");
+</script>
+</body>
+</html>

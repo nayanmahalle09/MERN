@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const p1 = Promise.resolve("Promise 1 ");
+        const p2 = Promise.reject("Promise 2 "); // <-- This one FAILS
+        const p3 = Promise.resolve("Promise 3 ");
+
+    Promise.all([p1, p2, p3])
+    .then((results) => {
+         console.log("All promises resolved:", results);
+    })
+    .catch((error) => {
+         console.log("One promise failed:", error);
+    });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      var obj={name:"Piyush"}
+
+      function sayHello(){
+        return "HEllo" +this.name
+      }
+
+      console.log(sayHello());
+
+      //var name = "Piyush"; // ✅ This attaches name to window.name
+
+      //var obj = { name: "Piyush" }; // ❌ This does NOT attach obj.name to window
+      //Yahan obj ek object hai, aur name us object ke andar hai —
+      // window.name ya global name nahi ban raha.
+
+//       ➔ Jab sayHello() directly call hota hai, this becomes window.
+
+// But window.name is undefined unless you manually define it.
+
+// Tumne window.name banaya hi nahi, tumne obj.name banaya hai.
+// Isliye this.name returns undefined.
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        const parentObject={
+            name:"Nayan",
+            age:23
+        }
+        const object={
+            greet:function(hobby){
+                this.hobby=hobby
+                console.log(`${this.name} \n ${this.age} \n ${this.hobby}`)
+            }
+        }
+
+
+       const fn= object.greet.bind(parentObject,"Coding")
+       fn()
+       console.log(parentObject)
+    </script>
+</body>
+</html>

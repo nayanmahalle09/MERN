@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{margin:0;
+     padding: 0;}
+
+    .container{height:100vh;
+                width: 100vw;
+                background-color: bisque;
+                border: 4px solid royalblue;
+                overflow: auto;
+                }
+
+    .box{height:500px;
+        width: 500px;
+        border: 5px solid rgb(125, 8, 8);
+        border-radius: 10px;
+        background-color: rgb(9, 101, 70);
+        transition:width;
+        transition-duration: 5s;
+        transition-delay: 1s;
+        transition-property:all;
+        transition-timing-function: linear;
+    }
+
+    .box:hover{width:1000px;background-color: blanchedalmond;height:500px;}
+
+
+
+</style>
+<body>
+    <div class="container"> <div class="box"> </div> </div>
+   
+</body>
+</html>

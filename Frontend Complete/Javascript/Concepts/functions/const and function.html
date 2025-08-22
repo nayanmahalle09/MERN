@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+
+    <!-- //🧪 Quick analogy:
+    Think of two rooms:
+    
+    Room A (the function) has a whiteboard with ans = 25.
+    
+    Room B (outside the function) has its own whiteboard, and also writes ans = 25.
+    
+    They’re not writing on the same board, so no one is overwriting or redeclaring anything in the same scope.
+    
+    So in short:
+    
+    ✅ const cannot be redeclared or reassigned in the same scope.
+    🚫 But it can be declared again in a different scope, like you're doing here. -->
+        <script>
+            
+    const ans=6;
+    let squareNumber=function(num){
+        const ans=num**2;
+        return ans;
+    }
+    
+    console.log(squareNumber(5));
+    
+    let addNumber=(num1,num2)=>{
+        const ans=num1+num2;
+        return ans;
+    }
+    
+    console.log(addNumber(4,5));
+        </script>
+    </body>
+    </html>
+    
+</body>
+</html>

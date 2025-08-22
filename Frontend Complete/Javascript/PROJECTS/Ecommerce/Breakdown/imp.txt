@@ -1,0 +1,16 @@
+Operation                      Method            Return     Notes
+---------------------------------------------------------------------------
+Number → String                num.toString()    string     Converts number 
+                                                             to string
+
+String → Number (any)         Number(str)       number     Converts string 
+                                                             to number
+
+String → Integer              parseInt(str)     number     Parses integer 
+                                                             from string
+
+String → Decimal              parseFloat(str)   number     Parses float 
+                                                            from string
+
+Fixed Decimal Places (Num)    num.toFixed(n)    string     Returns string 
+                                                            with n decimals

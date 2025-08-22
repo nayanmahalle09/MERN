@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+
+.red-text { color: red; }
+.bold-text { font-weight: bold; }
+
+
+</style>
+
+
+<body>
+    <p class="red-text bold-text" id="para"> Hello World</p>
+
+    <script>
+        let element=document.getElementById("para");
+        console.log("Before:",element.className);
+
+        
+    //    element.setAttribute("class","newClass1")
+    //    element.setAttribute("class","newClass2")
+
+//     The second one will overwrite the first one! ❌
+
+// Because setAttribute("class", "value") sets the entire class attribute, not adds another class.
+// So when you do the second setAttribute, it replaces the old value.
+
+
+    element.className="newClass1 newClass2"
+        console.log("After:",element.className);
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="div1">
+        <p>
+            Here <br>is your orginal <br>para
+        </p>
+
+        <h2 style="display: none;">
+            This is hidden content
+        </h2>
+    </div>
+<script>
+    let ans1=document.getElementById("div1");
+    console.log("This is your innerHTML:",ans1.innerHTML);
+    console.log("This is your innerText:",ans1.innerText);
+ 
+    ans1.innerHTML=" <p> This is new content of innerHTML </p>"
+    console.log("InnerHTML:",ans1.innerHTML);
+
+  //Here we cannot see div it only shows us Hi am the new content but when we inspect and checks div is deleted we can see its not 
+
+    //Here also we can check but while using outerHTML it will not visible
+
+    let ans2=document.getElementById("div1");
+    console.log(ans2);
+
+    ans1.innerText=" <p> This is new content of innerText </p>"
+    console.log("InnerText:",ans1.innerText);
+
+    let ans3=document.getElementsByTagName("p")[0];
+    console.log(ans3);
+
+    //Here we can see that using innerText treats the p tag as string and not like tag we tried accessing p tag but it is not but it not in the case of innerHTML
+
+    //We can also see in display window it showed as along with p tag because its a string
+
+</script>
+</body>
+</html>

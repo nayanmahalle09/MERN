@@ -1,0 +1,3 @@
+response.json() first reads the body (stream), then parses it → takes time → returns a Promise
+
+JSON.parse() only parses, so you must already have the full JSON string → returns instantly

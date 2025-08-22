@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stretch Example</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+            align-items: stretch; /* Items will stretch to match the tallest item */
+            gap: 10px; /* Adds spacing between items */
+            border: 2px solid black;
+            height: 300px; /* Defines the height of the flex container */
+        }
+
+        .box {
+            width: 200px;
+            background-color: rgb(48, 54, 73);
+            color: white;
+            text-align: center;
+            
+        }
+
+        .box:nth-child(2) {
+            height: 150px; /* Only one box has a height */
+            background-color: rgb(100, 149, 237);
+        }
+    </style>
+</head>
+<body>
+
+<div class="parent">
+    <div class="box">BOX 1</div>
+    <div class="box">BOX 2 (Fixed Height)</div>
+    <div class="box">BOX 3</div>
+    <div class="box">BOX 4</div>
+</div>
+
+</body>
+</html>

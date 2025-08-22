@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function validateAge(Age){
+
+if(Age<18)
+
+    throw new Error("Age must be 18 or greater than 18");
+
+else
+
+    console.log("Age is valid");
+
+}
+
+try{
+validateAge(7);
+}
+catch(error)
+{
+console.log("Error:",error.message);
+}
+    </script>
+</body>
+</html>

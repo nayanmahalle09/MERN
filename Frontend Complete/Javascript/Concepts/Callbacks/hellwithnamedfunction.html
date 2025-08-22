@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fetchUser(callback) {
+    setTimeout(() => {
+        console.log("User fetched");
+        callback();
+    }, 3000);
+}
+
+function fetchPosts(callback) {
+    setTimeout(() => {
+        console.log("Posts fetched");
+        callback();
+    }, 1000);
+}
+
+function fetchComments(callback) {
+    setTimeout(() => {
+        console.log("Comments fetched");
+        callback();
+    }, 5000);
+}
+
+function allTasksCompleted() {
+    console.log("All tasks completed!");
+}
+
+
+// Nested Callbacks (Callback Hell)
+function startProcess() {
+    fetchUser(function  () {
+        fetchPosts(function () {
+            fetchComments(allTasksCompleted);
+        });
+    });
+}
+
+startProcess();
+
+
+
+    </script>
+</body>
+</html>

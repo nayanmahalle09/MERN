@@ -1,0 +1,24 @@
+What’s happening step-by-step?
+🔹 Step 1: let inner = outerFunction();
+This calls outerFunction().
+
+Inside outerFunction, it defines:
+
+name = "Nayan"
+
+the function innerFunction()
+
+Then it returns the innerFunction function itself (not its result).
+
+So inner now holds that returned function:
+
+let inner = function innerFunction() { console.log(name); }
+
+
+🔹 Step 2: inner();
+Now you're calling the returned innerFunction.
+
+This is the moment it actually runs.
+
+It logs "Nayan", using the name from the closed-over outer scope.
+

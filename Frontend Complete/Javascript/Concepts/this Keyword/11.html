@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const calculator={
+            read(){
+                this.a=+prompt("a",0);
+//prompt("a", 0) opens a popup and asks the user to enter value of a
+
+// +prompt(...) converts the input from string to number using the unary plus +
+
+// this.a means: "store the input in the a property of the current object" (calculator)
+
+// Same goes for this.b
+
+                this.b=+prompt("b",0);
+            },
+
+            sum(){
+                return this.a + this.b;
+            },
+
+            multiply(){
+                return this.a * this.b;
+            },
+        };
+
+        console.log(calculator); // shows object with a and b
+        calculator.read();
+        console.log(calculator.sum());
+        console.log(calculator.multiply());
+    </script>
+</body>
+</html>
+
+
+<!-- ✅ Why this refers to calculator object:
+When you call a method like calculator.read(), the function is executed in the context of calculator.
+
+So, inside read(), this.a and this.b are actually properties of the calculator object.
+
+That means the values you input are stored in calculator.a and calculator.b, not in the global object. -->
+

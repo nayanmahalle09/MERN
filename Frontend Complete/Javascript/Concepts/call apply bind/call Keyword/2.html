@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+   var obj={name:"Piyush"};
+
+   function sayHello(age){
+    return `Hello ${this.name} is ${age}  years old`
+   };
+   console.log(sayHello.call(obj,24));
+   console.log(obj);
+
+//    //Previous Example	Current Example
+// Inside the function, this.age = age → (it modified the object)
+// 	Only reading this.name and returning a string
+
+// Object was modified (new property added)	
+// Object is not modified
+
+// After function call, object changed
+// 	After function call, object remains same
+
+// Result: object has new properties	
+// Result: object is untouched
+    </script>
+</body>
+</html>

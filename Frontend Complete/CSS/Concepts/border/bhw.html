@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS Border Demo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f0f0f0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .solid-border {
+      border: 2px solid #4CAF50;
+    }
+
+    .dashed-border {
+      border: 2px dashed #FF9800;
+    }
+
+    .dotted-border {
+      border: 2px dotted #2196F3;
+    }
+
+    .double-border {
+      border: 4px double #9C27B0;
+    }
+
+    .different-sides {
+      border-top: 5px solid red;
+      border-right: 5px dashed green;
+      border-bottom: 5px dotted blue;
+      border-left: 5px double purple;
+    }
+
+    .border-radius {
+      border: 2px solid black;
+      border-radius: 15px;
+    }
+
+    .border-shorthand {
+      border: 3px solid orange;
+    }
+
+    .no-border {
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Border Examples</h1>
+
+  <div class="box solid-border">
+    <strong>Solid Border:</strong> border: 2px solid #4CAF50;
+  </div>
+
+  <div class="box dashed-border">
+    <strong>Dashed Border:</strong> border: 2px dashed #FF9800;
+  </div>
+
+  <div class="box dotted-border">
+    <strong>Dotted Border:</strong> border: 2px dotted #2196F3;
+  </div>
+
+  <div class="box double-border">
+    <strong>Double Border:</strong> border: 4px double #9C27B0;
+  </div>
+
+  <div class="box different-sides">
+    <strong>Different Borders on Each Side:</strong><br>
+    Top: solid red<br>
+    Right: dashed green<br>
+    Bottom: dotted blue<br>
+    Left: double purple
+  </div>
+
+  <div class="box border-radius">
+    <strong>Rounded Border:</strong> border-radius: 15px;
+  </div>
+
+  <div class="box border-shorthand">
+    <strong>Border Shorthand:</strong> border: 3px solid orange;
+  </div>
+
+  <div class="box no-border">
+    <strong>No Border:</strong> border: none;
+  </div>
+
+</body>
+</html>

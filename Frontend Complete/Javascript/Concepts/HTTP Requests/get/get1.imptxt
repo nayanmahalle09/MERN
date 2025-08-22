@@ -1,0 +1,72 @@
+✅ 1. const response = await fetch(url)
+This awaits the network request.
+Returns a Response object (like a sealed box 📦).
+At this point, the request has succeeded, and the response includes:
+
+HTTP headers
+
+Status code
+
+Body (not yet readable as JSON/text)
+
+✅ 2. let data = response.json()
+This starts reading the body of the response.
+Returns a Promise that will resolve with the actual JSON object.
+Why? Because the response body is a ReadableStream and converting it to JSON takes time (like reading and parsing a file).
+
+So if you don’t use await here, you just get:
+
+Promise { <pending> }
+
+So your code should be:
+
+const response = await fetch(url);
+const data = await response.json();
+
+
+
+All Common Methods on Response Object
+When you do:
+
+const response = await fetch(url);
+
+Then response has these methods:
+
+Method	                    Description	                            Returns
+response.json()	        Parses body as JSON	                    Promise → Object
+response.text()	        Reads body as plain text	            Promise → String
+
+response.formData()	    Parses body as FormData                 Promise → FormData
+                        (used in form submissions)	
+
+
+response.status         The actual HTTP status code              Do not return Promise
+
+response.headers        Gives you the headers                   Do not return Promise
+                        returned by the server
+                        
+
+SO:
+
+Common methods on Response:
+
+response.json() → Reads body and parses to JS object. (Returns a Promise)
+response.text() → Reads body as plain text. (Returns a Promise)
+response.formData() → Used when response contains HTML form data. (Also a Promise)
+
+Other properties:
+
+response.status → Status code like 200 or 404 (No Promise here)
+response.headers → All response headers (No Promise)
+
+Some of them return Promises, because:
+
+Reading the body (which is a stream) takes time.
+Parsing into correct format takes additional time.
+
+
+
+🎯 Final Key Point:
+Even though await fetch(url) is resolved, that doesn't mean the body content is ready. The body needs to be read and parsed, which also takes time → hence another Promise.
+
+

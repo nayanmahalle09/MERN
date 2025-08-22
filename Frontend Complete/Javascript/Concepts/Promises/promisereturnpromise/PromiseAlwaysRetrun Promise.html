@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("Script start...");
+
+let promise1 = new Promise((resolve, reject) => {
+    setTimeout(() => {
+        console.log("Promise 1 resolved");
+        resolve("Result from Promise 1");
+    }, 2000);
+});
+
+// Chaining
+let promise2 = promise1.then((dataFromP1) => {
+    console.log("Data from promise1:", dataFromP1);
+    
+    // Returning a normal value
+    return "Processed Data";
+});
+
+promise2.then((dataFromP2) => {
+    console.log("Data from promise2:", dataFromP2);
+});
+
+console.log("Script End...");
+
+    </script>
+</body>
+</html>

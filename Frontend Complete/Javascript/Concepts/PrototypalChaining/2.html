@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correct Prototype Example</title>
+</head>
+<body>
+    <script>
+        let animal = {
+            canEat: true,
+            makeSound: function() {
+                console.log("Animal makes a sound");
+            }
+        };
+
+        let dog = {
+            breed: "Labrador"
+        };
+
+        let puppy = {
+            age: 1
+        };
+
+        // Now set prototypes properly
+        Object.setPrototypeOf(dog, animal);  // dog --> animal
+        Object.setPrototypeOf(puppy, dog);   // puppy --> dog
+
+        console.log(puppy.breed);    // "Labrador" (inherited from dog)
+        console.log(puppy.canEat);   // true (inherited from animal)
+        puppy.makeSound();           // "Animal makes a sound" (inherited from animal)
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Disable Button Example</title>
+</head>
+<body>
+
+  <button id="submitBtn">Submit</button>
+
+  <script>
+    let btn = document.getElementById("submitBtn");
+
+    function handleSubmit(event) {
+      event.preventDefault();     // (Optional) In case it's a submit button inside form
+      btn.disabled = true;         // 🔥 Disable the button
+      btn.textContent = "Submitted!";  // 🔥 Change the text
+      btn.style.backgroundColor = "beige";  // 🔥 Make it look disabled
+    }
+
+    btn.addEventListener("click", handleSubmit);
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+<!-- btn.disabled = true — Where Does It Come From?
+📌 It's a built-in property of HTML elements — specifically for form controls like:
+
+<button>
+
+<input>
+
+<select>
+
+<textarea>
+
+
+disabled Property
+true → disables the element (grayed out, unclickable)
+
+false (or remove the attribute) → enables the element
+
+btn.disabled = true;
+👉 Is not custom JavaScript — it uses the standard DOM property of form elements defined by HTML specifications.
+
+
+btn.setAttribute("disabled", true); // works too -->

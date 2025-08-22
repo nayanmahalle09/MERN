@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Animal(name){
+            this.name=name;
+        }
+
+        Animal.prototype.speak=function(){
+            console.log(`${this.name} makes sound`);
+        }
+
+        function Dog(name,breed){
+            Animal.call(this,name);
+            this.breed=breed;
+        }
+
+        Dog.prototype=Object.create(Animal.prototype);
+        Dog.prototype.constructor=Dog;
+
+        const myDog1=new Dog("Rex","Lab");
+        const myDog2=new Dog("Sheru","Sher");
+
+        myDog1.speak();
+        myDog2.speak();
+
+        Dog.prototype.bark=function(){
+            console.log(`${this.name} barks loudly`)
+        }
+
+        myDog1.bark();
+        const animal1=new Animal("Some Animal");
+        animal1.bark();
+
+    //Try commenting out Object.create and this will prink animal1.bark() 
+    </script>
+</body>
+</html>

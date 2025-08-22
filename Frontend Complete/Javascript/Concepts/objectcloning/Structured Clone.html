@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+//This structured clone method gives the error when we try to copy function before the compilation it does not allow it
+
+// It only allows to copy us nested objects not Functions
+
+
+let obj1={
+    age:23,
+    height:"6feet",
+    weight:71,
+    address:{
+        location:"Pune",
+        Job:"Dev"
+    },
+    // getData:()=>{
+    //     return "Your Data is here";
+    // }
+
+};
+
+const obj2 = structuredClone(obj1);
+
+obj1.address.location="Mumbai";
+obj1.age=55;
+
+console.log(obj1);
+console.log(obj2);
+// console.log(obj1.getData());
+// console.log(obj2.getData());
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Variable declared outside any function or block are accessible anywhere
+        //Global Scope
+
+        var x=1;
+        let y=2;
+        const z=3;
+
+        function print(){
+            return  console.log(x,y,z);
+        }
+        print();
+
+        //Variables declared inside function are only accessible within that function
+        // i.e. Function Scoped
+
+
+        console.log(a);
+        console.log(b);
+        console.log(c);
+        
+        function sayMyName(){
+            var a=1;
+            let b=2;
+            const c=3;
+        }
+
+
+        //let and const keywords are only accessible in block.But var keyword is accessible outiside. Only the var is accessible not its assigned value
+        //i.e. Block Scoped
+
+        
+        console.log(i);
+        console.log(j);
+        console.log(k);
+        
+        {
+            var i=1;
+            let j=2;
+            const k=3;
+        }
+
+        console.log(i);
+        console.log(j);
+        console.log(k);
+        
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const calculator={
+            total:0,
+
+            add(a){
+                this.total+=a;
+                return this;
+                // It returns this → i.e. returns the whole calculator object again
+
+            },
+
+            multiply(a){
+                this.total*=a;
+                return this;
+            },
+
+            subtract(a){
+                this.total-=a;
+                return this;
+            }
+        };
+
+        const result=calculator
+        .add(10)
+        .multiply(5)
+        .subtract(30)
+        .add(10);
+
+        console.log(result.total)
+    </script>
+</body>
+</html>
+
+
+<!-- First, what is method chaining?
+Method chaining only works if each method returns the object itself, so the next method can be called on that returned object.
+
+CASE 1
+
+add(a) {
+  this.total += a;
+  return this.total; // ❌ returns a number, not the object
+}
+
+So when you do this:
+
+const result = calculator.add(10).multiply(5);
+
+Here’s what happens:
+calculator.add(10) runs.
+this.total becomes 10
+returns 10 (a number)
+Now you’re doing 10.multiply(5) ← ❌
+10 is not an object.
+It doesn't have a multiply method.
+❌ Error: multiply is not a function
+
+
+CASE 2
+
+add(a) {
+  this.total += a;
+  return this; // ✅ returns the calculator object
+}
+
+
+So when you do this:
+
+const result = calculator.add(10).multiply(5);
+
+Here’s what happens:
+
+add(10) sets total = 10 and returns the calculator object
+Then you do calculator.multiply(5)
+It works because the object has a multiply method! -->
+
+

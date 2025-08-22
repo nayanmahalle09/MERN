@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Animal(name) {
+    this.name = name;
+}
+
+Animal.prototype.speak = function() {
+    console.log(`${this.name} makes a sound.`);
+};
+
+function Dog(name, breed) {
+    Animal.call(this, name);
+    this.breed = breed;
+}
+
+// Link Dog.prototype to Animal.prototype
+Dog.prototype = Object.create(Animal.prototype);
+
+// Modify Dog.prototype
+Dog.prototype.bark = function() {
+    console.log(`${this.name} barks!`);
+};
+
+// Create instances
+const dog1 = new Dog("Rex", "Labrador");
+const dog2 = new Dog("Buddy", "Golden Retriever");
+
+// Modify Dog.prototype (only Dog instances are affected)
+Dog.prototype.bark = function() {
+    console.log(`${this.name} now barks loudly!`);
+};
+
+dog1.bark(); // Rex now barks loudly!
+dog2.bark(); // Buddy now barks loudly!
+
+// Modify Animal.prototype (this affects both Animal and Dog instances)
+Animal.prototype.speak = function() {
+    console.log(`${this.name} says something different!`);
+};
+
+const animal = new Animal("Some Animal");
+animal.speak(); // Some Animal says something different!
+
+dog1.speak(); // Rex says something different!
+dog2.speak(); // Buddy says something different!
+
+    </script>
+</body>
+</html>

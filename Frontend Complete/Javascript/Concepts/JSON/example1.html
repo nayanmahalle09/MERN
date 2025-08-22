@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let object={
+            name:"Nayan",
+            age:23,
+            address:{
+                city:"Warud",
+                state:"MH"
+            }
+        }
+
+
+        let jsonString=JSON.stringify(object)
+        console.log(jsonString)
+        console.log(typeof(jsonString))
+
+
+        const jsonObject=JSON.parse(jsonString)
+        //Here if we will do like:
+
+        //  const jsonObject=JSON.parse(object)
+
+        //It will give error that object cannot be conerted into object
+
+// JSON.parse() only works on a JSON string, not a JS object.
+
+// So trying to parse a raw object will throw:
+
+// Uncaught SyntaxError: Unexpected token o in JSON at position 1
+
+// Because JS tries to treat it like a string starting with o from [object Object].
+
+
+        console.log(jsonObject)
+        console.log(typeof(jsonObject))
+        console.log(jsonObject.name)
+    </script>
+</body>
+</html>

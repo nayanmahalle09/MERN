@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //With variables
+
+        let x=10;
+        let y=x;
+        console.log(y);
+        y=12;
+        console.log(y);
+        console.log(x);
+    
+        //With varibales without deep and shallow copy
+
+        let obj1={name:"Nayan",
+            age:12
+        };
+        let obj2=obj1;
+        console.log(obj2);
+
+        obj2.name="Aditya";
+        console.log(obj2);
+        console.log(obj1);
+
+
+
+
+    </script>
+</body>
+</html>

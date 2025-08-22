@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class user {
+  constructor(n) {
+    this.name = n; // Initializes the "name" property
+  }
+
+  getName() {
+    console.log(this.name);
+  }
+}
+
+const User = new user("Piyush"); // constructor runs here
+User.getName(); // logs: Piyush
+
+    </script>
+</body>
+</html>

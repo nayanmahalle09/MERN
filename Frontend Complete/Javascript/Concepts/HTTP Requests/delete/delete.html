@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DELETE Example</title>
+</head>
+<body>
+  <script>
+
+    //Using Delete request we will se id: 1 empty try commenting out method:"Delete" then we will see data in the id: 1 
+    
+    async function deleteData() {
+      const response = await fetch('https://dummyjson.com/posts/1', {
+        method: 'DELETE'
+      });
+
+      const data = await response.json();
+      console.log("delete data response: ", data);
+    }
+
+    deleteData();
+  </script>
+</body>
+</html>

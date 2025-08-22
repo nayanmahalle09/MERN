@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+
+    #div{
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+   
+
+</style>
+<body>
+
+    <div id="div" class="white ">
+            <button id="btn" class="black">
+                    Toggle
+            </button>
+    </div>
+    <script>
+
+        const div=document.getElementById("div")
+        const button=document.getElementById("btn")
+
+        button.addEventListener("click",()=>{
+
+            div.classList.toggle("black")
+            div.classList.toggle("white")
+            button.classList.toggle("white")
+            button.classList.toggle("black")
+            
+            
+        })
+
+    </script>
+</body>
+</html>

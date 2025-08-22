@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    #div1{
+        background-color: beige;
+        border: 2px solid black;
+        margin: 5px;
+        height: 200px;
+        width: 100%;
+        
+    }
+
+    #div2{
+        background-color: rgb(195, 195, 89);
+        border: 2px solid black;
+        margin: 5px;
+        height: 200px;
+        width: 100%;
+        
+    }
+</style>
+<body>
+    <div id="div1">
+        I am div1
+        <div id="section1">
+            I am the Section 1 inside div1
+        </div>
+    </div>
+
+    <div id="div2">
+        I am div2
+        <div id="article1">
+            I am the article 1 inside div2
+        </div>
+    </div>
+
+<script>
+    
+    let myDiv=document.getElementById("div2")
+
+    let newElement=document.createElement("p");
+    newElement.textContent="This is the newly addedd Para";
+    console.log(newElement);
+
+    myDiv.insertAdjacentElement("afterbegin",newElement);
+    console.log(myDiv);
+
+
+</script>
+</body>
+</html>

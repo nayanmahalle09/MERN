@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        try {
+    console.log("This is the first Line of try block")
+    let x=5;
+    console.log(x); 
+    throw new Error("Bhai pehle declare toh karle"); 
+    console.log("This is the Second Line of try block")
+} catch (err) {
+    console.log("This is the First Line of catch block");
+    console.log(err.message);
+    console.log("This is the Second Line of catch block");
+}
+
+    </script>
+</body>
+</html>

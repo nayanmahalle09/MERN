@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //Method 1
+
+        console.log("Method 1");
+        let obj1={name:"peter"};
+        let obj2=Object.assign({},obj1);
+        obj2.name="Bruce";
+        console.log(obj2.name);
+        console.log(obj1.name);
+
+        //Method 2
+
+        console.log("Method 2");
+        let user1={name:"peter"};
+        let user2={...obj1};
+        user2.name="Bruce"
+        console.log(user2.name);
+        console.log(user1.name);
+
+        //Problem with shallow copy
+
+        console.log("This is Problem in shallow Copy");
+
+        let obj3={name:"Nayan",
+                    address:{
+                        city:"Warud",
+                        state:"Maharashtra"
+                    }
+        };
+
+
+        let obj4=Object.assign({},obj3);
+        obj4.address.city="Morshi";
+        console.log(obj4);
+        console.log(obj3);
+
+        
+
+    </script>
+</body>
+</html>

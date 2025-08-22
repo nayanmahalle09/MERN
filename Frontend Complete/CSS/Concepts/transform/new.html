@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive hover effects on styled boxes within a container.">
+    <title>Interactive Boxes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100vw;
+            background-color: bisque;
+            border: 4px solid royalblue;
+            overflow: auto;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            font-size: xx-large;
+            height: 400px;
+            width: 400px;
+            border: 5px solid rgb(125, 8, 8);
+            border-radius: 10px;
+            margin: 30px;
+            padding: 30px;
+            transition-property: all;
+            transition-timing-function: linear;
+            transition-delay: 1s;
+            transition-duration: 10s;
+        }
+
+        #box1 {
+            background-color: rgb(38, 10, 69);
+            transform: rotate(30deg);
+        }
+
+        #box2 {
+            background-color: rgb(177, 71, 18);
+            transform: skewX(20deg);
+        }
+
+        #box3 {
+            background-color: rgb(177, 41, 80);
+            transform: scale(0.5);
+        }
+
+        #box4 {
+            background-color: rgb(51, 32, 112);
+            transform: skewY(30deg);
+        }
+
+        .box:hover {
+            background-color: aqua;
+            width: 600px;
+            height: 600px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="box1" class="box">Box 1</div>
+        <div id="box2" class="box">Box 2</div>
+        <div id="box3" class="box">Box 3</div>
+        <div id="box4" class="box">Box 4</div>
+    </div>
+</body>
+</html>

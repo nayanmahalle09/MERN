@@ -1,0 +1,20 @@
+Promise.all() and Promise.allSettled() run Promises in parallel, not sequentially.
+That’s why:
+
+    They're fast ✅
+
+    But not suitable ❌ when:
+
+        One task depends on the result of the previous.
+
+        Tasks must be executed in a specific order.
+
+
+When to use them:
+
+Promise.all() – You want to run multiple independent tasks at once and want them all to succeed.
+
+Promise.allSettled() – You want to run multiple tasks in parallel and get the result of all, even if some fail.
+
+.then() chaining / async-await sequential – When order matters or one task depends on the previous one.
+

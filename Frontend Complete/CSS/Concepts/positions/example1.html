@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<style>
+
+    /* go to inspect to see fixed position container */
+
+    #div{
+        width: 1500px;
+        
+    }
+    #relative{
+        height: 200px;
+        width: 200px;
+        border: 2px solid red;
+        position: relative;
+        top: 20px;
+        left:100px;
+       
+        
+    }
+
+
+    #absolute{
+        height: 200px;
+        width: 200px;
+        border: 2px solid red;
+        position: absolute;
+        top: 300px;
+        left:100px;
+       
+    }
+
+
+
+    #fixed{
+        height: 200px;
+        width: 200px;
+        border: 2px solid red;
+        position: fixed;
+        top: 550px;
+        left:100px;
+       
+    }
+</style>
+<body>
+    <div id="div">
+            <div id="relative">
+                This is relative position box
+            </div>
+
+            <div id="absolute">
+                     This is absolute position box
+            </div> 
+            
+             <div id="fixed">
+                     This is fixed position box
+            </div> 
+    </div>      
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para1">Before the Event</p>
+    <script>
+        let newPara=document.getElementById("para1");
+        newPara.addEventListener("click",changeText
+        );
+//Here we dont called the function and directly write it why?How function is called?
+
+// 🧠 Why do we not write changeText() here?
+// Because:
+
+// If you write changeText(), it will immediately execute the function right now when the page loads — which is NOT what you want.
+
+// You want the function to run only when the user clicks.
+
+// 👉 So you pass only the function name changeText, not changeText().
+// You're telling JavaScript:
+
+// "Hey browser, when the click event happens, then you can call changeText."
+
+
+        function changeText(){
+            let newPara=document.getElementById("para1");
+            newPara.textContent="After the Event"
+        }
+    </script>
+</body>
+</html>

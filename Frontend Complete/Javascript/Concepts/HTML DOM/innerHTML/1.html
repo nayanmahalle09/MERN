@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        <h1>
+            This is H1 in div1
+        </h1>
+    </div>
+    <div id="id1">
+        <h1>
+            This is H1 in id1
+        </h1>
+    </div>
+
+    <script>
+        // We dont need index to access h1 because we used querySelector also possible with getElemetsById because it is unique Return single element and query Selector also return single or we can say the first Element
+
+        //Here you can see it returns single elemet
+        
+        let ans1=document.querySelector("div");
+        console.log(ans1);
+        
+
+        //By using getElementByClassName or getElemetByTagName or querySelectorAll it returns collection/node list so that we have access it by index it is like array
+
+        //Here You can see that how there is collection
+
+        let ans2=document.getElementsByClassName("div1");
+        console.log(ans2);
+
+        //We can also use length property in this collection or node List
+
+        console.log(ans2.length);
+
+        //But not propert like forEach(),map(),filter() which is the property of orginal array.
+    </script>
+</body>
+</html>

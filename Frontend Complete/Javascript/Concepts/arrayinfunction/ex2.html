@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let array=[10,20,30,40,50];
+
+        let getSum=(array)=>{
+             let length=array.length;
+            let sum=0;
+
+                for(let index=0;index<length;index++){
+                     sum=sum+array[index];
+                 }
+
+                     return sum;    
+            }
+
+            let totalSum=getSum(array);
+            console.log(totalSum);
+    </script>
+</body>
+</html>

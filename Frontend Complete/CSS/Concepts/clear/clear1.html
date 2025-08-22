@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Float and Clear Example</title>
+  <style>
+    .container {
+      border: 2px solid black;
+      padding: 10px;
+      width: 600px;
+      margin: 0 auto;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      float: left;
+      margin-right: 10px;
+      background-color: skyblue;
+      text-align: center;
+      line-height: 100px;
+      font-weight: bold;
+    }
+
+    .clear-box {
+       clear: both;
+      background-color: lightcoral;
+      height: 100px;
+      text-align: center;
+      line-height: 100px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+
+    <!-- This box will NOT wrap beside floated boxes -->
+    <div class="clear-box">I used clear: both</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{margin:0;
+     padding: 0;}
+
+    .container{height:100vh;
+                width: 100vw;
+                background-color: bisque;
+                border: 4px solid royalblue;
+                overflow: auto;
+                }
+
+    .box{height:100px;
+        width: 500px;
+        border: 5px solid rgb(125, 8, 8);
+        border-radius: 70px;
+        background-color: rgb(9, 101, 70);
+        position: relative;
+        animation-name:box;
+        animation-timing-function:linear;
+        animation-duration: 10s;
+        animation-iteration-count:10;
+        animation-delay: 2s;
+        animation-direction: alternate-reverse;}
+        
+       
+    @keyframes box{
+        from{top:2300px; left:0;}
+        to  {top:2300px; left:3500px}
+    }
+    
+    .circle{width:170px;
+                height:75px;
+                border: 2px solid rgb(198, 204, 21);
+                border-radius: 63px;
+                background-color: rgb(218, 27, 183);
+                position: relative;
+                animation: circle;
+                animation-iteration-count:10;
+                animation-timing-function:linear;
+                animation-delay: 1s;
+                animation-direction: alternate-reverse;
+                animation-duration: 10s;
+                }
+
+    @keyframes circle{
+        
+        0%{top:1000px; left:0;}
+        23%{top:500px; left:200px;}
+        45%{top:1500px; left:3000px;}
+        65%{top:200px; left:900px;}
+        90%{top:500px; left:1300px;}
+
+    }
+    
+    
+
+</style>
+<body>
+    <div class="container">
+        <div class="box"></div>
+        <div class="circle"></div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PATCH Example</title>
+</head>
+<body>
+  <script>
+    async function patchData() {
+      const response = await fetch('https://dummyjson.com/posts/1', {
+        method: 'PATCH',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          title: 'Patched by Nayan only'
+        })
+      });
+
+      const data = await response.json();
+      console.log("PATCH response:", data);
+    }
+
+    patchData();
+  </script>
+</body>
+</html>

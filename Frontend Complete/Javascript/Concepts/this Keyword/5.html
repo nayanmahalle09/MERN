@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const user={
+            firstName:"Piyush!",
+            getName(){
+                const firstName="Nayan!";
+                return this.firstName;
+            },
+        };
+
+        console.log(user.firstName);
+
+        //this never overrides object property if this is declared again in the function
+    </script>
+</body>
+</html>

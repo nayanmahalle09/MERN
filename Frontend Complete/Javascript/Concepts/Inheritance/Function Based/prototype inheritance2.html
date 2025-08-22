@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       function Animal(name){
+           this.name = name;
+       }
+
+       Animal.prototype.speak = function() {
+           console.log(`${this.name} makes a sound`);
+       };
+
+       function Dog(name, breed){
+           Animal.call(this, name);  // Inherit properties
+           this.breed = breed;
+       }
+
+       Dog.prototype.barks = function() {
+           console.log(`${this.name} barks`);
+       };
+
+       // 🔧 Fix: Set prototype chain correctly
+       Object.setPrototypeOf(Dog.prototype, Animal.prototype);
+
+       const myDog = new Dog("Bruno", "Labrador");
+       const myDog2 = new Dog("Pinky", "German Shepherd");
+
+       myDog.speak(); // ✅ Bruno makes a sound
+       myDog.barks(); // ✅ Bruno barks
+       console.log(myDog.speak === myDog2.speak);// ✅ true (same reference)
+
+       
+    
+    </script>
+</body>
+</html>

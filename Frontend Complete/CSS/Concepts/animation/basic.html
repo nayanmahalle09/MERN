@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ball Animation</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    #p1 {
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ball {
+      height: 2rem;
+      width: 2rem;
+      border: 2px solid black;
+      border-radius: 50%;
+      background-color: rgb(219, 127, 14);
+      animation: ball 2s linear infinite alternate;
+      position: relative;
+    }
+
+    @keyframes ball {
+      from {
+        transform: translateX(-400px);
+      }
+      to {
+        transform: translateX(400px);
+      }
+    }
+  </style>
+</head>
+<body id="p1">
+  <div class="ball"></div>
+</body>
+</html>

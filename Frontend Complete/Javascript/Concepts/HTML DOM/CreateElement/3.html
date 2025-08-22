@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+
+    </div>
+
+    <div class="div2">
+
+
+    </div>
+</body>
+
+<script>
+    let newElement=document.createElement("para");
+    newElement.textContent="This is the new Para I created";
+
+    let newPara=document.getElementsByClassName("div1")[0];
+    newPara.appendChild(newElement);
+    console.log(newPara);
+
+    //Here I can See my Second div is not visible because in newPara you are only printing the first <div class="div1"> and its children (which now includes your new <para>).
+
+    // It does NOT automatically show the full page.
+    // ✅ It only shows the div1 element and what is inside it.
+
+    //Your second div <div class="div2"></div> is still there in the webpage, but you didn’t log it, so you don’t see it inside this particular console output.
+
+
+    //✅ If you want to see everything, you should do:
+    
+    console.log(document.body);
+
+</script>
+</html>

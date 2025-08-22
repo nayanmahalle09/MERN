@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var obj= {name:"Piyush"};
+
+        function sayHello(age,work)
+        {
+            return "Hello"+" " + this.name +" "+ "is"+ age +" "+ "years old" +"Your work is" + work; 
+        }
+
+      console.log(sayHello.call(obj,23,"Tester"));
+      console.log(sayHello.apply(obj,[26,"Anaylst"]));
+
+        console.log(obj);
+    </script>
+
+</body>
+</html>

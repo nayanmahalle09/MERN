@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">I am the First Para
+
+        <div>
+
+            I am the Div inside the First Para
+
+        </div>
+    </p>
+
+    <section>
+        I am the last section
+    </section>
+
+    <script>
+     let newElement=document.createElement("h1");
+        newElement.innerText="I am the newly created Element"
+        console.log(newElement);
+        
+        let paraTag=document.getElementById("para");
+        para.appendChild(newElement);
+        console.log(paraTag);
+    </script>
+    
+</body>
+</html>

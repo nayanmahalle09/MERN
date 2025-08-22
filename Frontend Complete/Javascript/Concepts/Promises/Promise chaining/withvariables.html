@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Measurement</title>
+</head>
+<body>
+    <script>
+        console.log("Hi Nayan");
+
+        let t1 = performance.now(); // Start time
+
+        // Promises are created immediately and stored in variables
+        const fetchUser = new Promise((resolve) => {  
+            setTimeout(() => {
+                console.log("User fetched");
+                resolve();  
+            }, 3000);
+        });
+
+        const fetchPosts = new Promise((resolve) => {  
+            setTimeout(() => {
+                console.log("Posts fetched");
+                resolve();  
+            }, 1000);
+        });
+
+        const fetchComments = new Promise((resolve) => { 
+            setTimeout(() => {
+                console.log("Comments fetched");
+                resolve();  
+            }, 5000);
+        });
+
+        // Run promises sequentially by chaining with then
+        fetchUser
+            .then(() => fetchPosts)
+            .then(() => fetchComments)
+            .then(() => {
+                console.log("All tasks completed!");
+                let t2 = performance.now(); // End time after all async tasks complete
+                console.log("Execution time:", (t2 - t1)); // No .toFixed(2)
+            });
+
+
+        
+
+    </script>
+</body>
+</html>

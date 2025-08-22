@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="parent">
+        <div id="child">
+            <button id="childBtn">Click Me</button>
+        </div>
+    </div>
+
+    <script>
+        const parent=document.getElementById("parent")
+        const child=document.getElementById("child")
+        const childBtn=document.getElementById("childBtn")
+
+
+        parent.addEventListener("click",()=>{
+            console.log("Parent Clicked")
+        },false)
+
+        child.addEventListener("click",()=>{
+            console.log("Child Clicked")
+        })
+
+        childBtn.addEventListener("click",()=>{
+            console.log("Child Button Clicked")
+        })
+
+        
+    </script>
+</body>
+</html>

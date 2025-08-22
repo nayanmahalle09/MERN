@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+
+    .container{
+        height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .box{
+        height: 60vh;
+        width: 40vw;
+        border: 2px solid black;
+        position: relative;
+    
+    }
+
+    .container>.box>:first-child{
+        text-align: center;
+    }
+
+    .container>.box>.ball{
+        height: 2rem;
+        width: 2rem;
+        border-radius:1rem;
+        background-color: rgb(222, 65, 65);
+        position: absolute;
+        animation-name: ball;
+        animation-duration: 10s;
+        animation-delay: 1s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        
+    }
+    @keyframes ball {
+
+    0% {
+                bottom: 50px;
+                left: 150px;
+            }
+            25% {
+                bottom: 200px;
+                left: 100px;
+            }
+            50% {
+                bottom: 50px;
+                left: 50px;
+            }
+            75% {
+                bottom: 200px;
+                left: 250px;
+            }
+            100% {
+                bottom: 50px;
+                left: 150px;
+            }
+        
+        
+        }
+    
+
+    .container>.box>.slide{
+        height: 1rem;
+        width: 5rem;
+        border-radius:0.5rem;
+        background-color: rgb(42, 150, 98);
+        position: absolute;
+        animation-name: slide;
+        animation-duration: 2s;
+        animation-delay: .3s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-direction: alternate-reverse;
+        overflow: none;
+        
+    }
+    @keyframes slide {
+
+        0%{
+            left:0%;
+            bottom:0%;
+        }
+        
+
+        100%{
+            left:85%;
+            bottom:0%;
+        }
+        
+    }
+
+
+</style>
+<body>
+    <div class="container">
+    <div class="box">
+        <h2>Catch The Ball</h2>
+        <div class="ball"></div>
+        <div class="slide"></div>
+    </div>
+</div>
+</body>
+</html>

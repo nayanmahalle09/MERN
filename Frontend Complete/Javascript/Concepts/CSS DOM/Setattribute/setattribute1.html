@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div id="id-para1" class="class-para1">
+    I am the Para1
+  </div>
+
+  <a href="https://www.google.com">Click here to Navigate</a>
+
+
+
+  <script>
+    let element=document.getElementById("id-para1");
+   console.log("Before:",element.id," ",element.className);
+
+   element.setAttribute("id","id-newPara");
+   element.setAttribute("class","class-newPara");
+
+   console.log("After:",element.id," ",element.className);
+
+   let element2=document.getElementsByTagName("a")[0];
+   element2.setAttribute("href","https://www.openai.com")
+  </script>
+</body>
+</html>

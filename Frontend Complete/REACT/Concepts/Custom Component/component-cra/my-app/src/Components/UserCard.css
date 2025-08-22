@@ -1,0 +1,15 @@
+.card-container{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: beige;
+    border: 2px solid black;
+}
+
+.card-container>img{
+    height: 10rem;
+    width: 10rem;
+}

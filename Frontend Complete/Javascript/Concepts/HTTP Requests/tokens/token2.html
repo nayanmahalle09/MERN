@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        async function loginAndGetToken() {
+  const response = await fetch('https://reqres.in/api/login', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-api-key': 'reqres-free-v1'
+    },
+    body: JSON.stringify({
+      email: 'eve.holt@reqres.in',
+      password: 'cityslicka'
+    })
+  });
+
+  const data = await response.json();
+  console.log('Received token:', data.token);
+  return data.token;
+}
+
+
+async function getUserListWithToken(token) {
+  const response = await fetch('https://reqres.in/api/users?page=2', {
+    method: 'GET',
+    headers: {
+      'Authorization': `Bearer ${token}`,
+      'x-api-key': 'reqres-free-v1'
+    }
+  });
+
+  const data = await response.json();
+  console.log('User List:', data);
+}
+
+
+
+async function run() {
+const token = await loginAndGetToken();    // you got the token here
+await getUserListWithToken(token);         // you passed the token here
+
+};
+
+
+run()
+
+
+    </script>
+</body>
+</html>

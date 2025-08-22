@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+          class Example{
+            constructor(value){
+                this.value=value;
+            }
+
+             static show(){
+                console.log(this.value);
+            }
+        }
+       Example.show();
+
+//this inside a static method refers to the class (Example) itself,
+// but Example class doesn’t have a value property directly.
+
+// In your class:
+
+// this.value = value; is created only when you do new Example('some value').
+
+// But here you didn't create any object.
+
+// The class Example itself doesn't have value as its own property!
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //They can be returned from the other functions
+
+
+       
+        //Example 2
+        
+        function solve2(number1){
+            return function(number2){
+                return number1*number2; // Now number1 comes from solve, number2 from the inner function
+            }
+        }
+
+        let ans2=solve2(5);// ans is now a function that multiplies by 5
+        let finalAns2=ans2(2);// Calls that function with 2 → 2 * 5 = 10
+        console.log(finalAns2);
+    </script>
+</body>
+</html>

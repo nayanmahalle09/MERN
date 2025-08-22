@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        <div class="div2">
+            <h1>
+                This is my Orginal H1
+            </h1>
+        </div>
+    </div>
+
+    <script>
+        let ans1=document.querySelector("div");
+        console.log(ans1);
+       console.log( ans1.innerHTML);
+       ans1.innerHTML="This is my new Content";
+       console.log( ans1.innerHTML);
+       //Here the innerHTML replaces the content itelf and not the Element
+    </script>
+</body>
+</html>

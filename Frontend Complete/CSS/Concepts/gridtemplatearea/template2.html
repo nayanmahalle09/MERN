@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{margin: 0; padding: 0; box-sizing: border-box;}
+
+        .container{height: 100vh;
+                    width: 100vw;
+                    background-color: bisque;
+                    border: 2px solid gold;
+                    padding: 4rem;
+                    gap: 1rem;
+                    display: grid;
+                    grid-template-areas: 
+                    "Header Header Content3"
+                    "Content1 Content2 Content3"
+                   
+                    ;
+        }
+        
+        .item{background-color: cornsilk;
+            border: 2px solid black;
+            padding: 1rem;
+            }
+        
+    #Header{grid-area:Header;}
+    
+    #Content1{grid-area: Content1;}
+
+    #Content2{grid-area: Content2;}
+
+    #Content3{grid-area: Content3;}
+
+        
+    </style>
+<div class="container">
+    <div class="item" id="Header">Header</div>
+    <div class="item" id="Content1">Content1</div>
+    <div class="item" id="Content2">Content2</div>
+    <div class="item" id="Content3">Content3</div>
+    
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Constructor Inheritance</title>
+</head>
+<body>
+  <script>
+    function Parent(name, age) {
+      console.log("Parent function is executed")  
+      this.name = name;
+      this.age = age;
+    }
+
+    function Child(name, age) {
+      // Inherit properties from Parent
+      Parent.call(this, name, age);
+    }
+
+    // Create an instance of Child
+    const childObj = new Child("Nayan", 23);
+    console.log(childObj);
+    // Output: Child { name: "Nayan", age: 23 }
+  </script>
+</body>
+</html>
+
+
+1. new Child(...) is called
+A new object is created: this = {} (empty object)
+
+The function Child() starts running with this pointing to that new object
+
+2. Inside Child(name, age):
+Parent.call(this, name, age)
+You're calling the Parent() function
+
+And you're telling it:
+
+“Hey Parent, use this same object (the Child object) as your this.”
+
+So now inside Parent():
+
+this.name = name; // becomes: childObj.name = "Nayan"
+this.age = age;   // becomes: childObj.age = 23
+3. Parent does not return anything — it just adds properties into the object (which is shared via this).
+4. Execution returns to Child, and then to the new call:
+const childObj = new Child("Nayan", 23);
+Now childObj has the properties:
+
+{ name: "Nayan", age: 23 }
+
+✅ So to rephrase your words accurately:
+When we create a Child instance and pass arguments, the Child function is executed. Inside it, we call Parent.call(this, ...) — which means:
+“Run the Parent function, but make it add properties to the same object that Child is working on.”
+This is how the Child instance ends up with name and age.

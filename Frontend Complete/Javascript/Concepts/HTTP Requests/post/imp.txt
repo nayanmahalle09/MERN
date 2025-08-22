@@ -1,0 +1,23 @@
+Even though GET is used to retrieve data from the server, when we use POST, the server usually responds with something — like confirmation, or the data you just sent back with some extra info.
+
+So yes — POST does return a response, and you can read it just like you do with GET, using await response.json().
+
+
+Here’s what’s happening:
+
+1.You send a POST request to https://dummyjson.com/posts/add.
+
+2.The server accepts it and responds with JSON data (usually the new post object it created).
+
+3.await response.json() reads and parses that response body.
+
+4.So you do get a response after POST — not automatically stored in server database (since it's a dummy API), but you do get data back in the response.
+
+
+
+📦 Think of it like this:
+POST → You send a package to a server.
+
+The server opens it and sends you a receipt back.
+
+You’re logging that receipt using console.log("post data response:", data)

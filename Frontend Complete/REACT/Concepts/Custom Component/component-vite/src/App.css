@@ -1,0 +1,21 @@
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  background-color: lightgray;
+  padding: 20px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 20px; /* optional spacing between cards */
+  padding: 20px;
+  flex-wrap: wrap;
+  height: 80%;
+  width: 80%;
+ 
+  
+}

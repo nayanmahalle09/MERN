@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Example</title>
+  <style>
+    /* Tag selector */
+    h1 {
+      color: darkblue;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: yellow;
+    }
+
+    /* ID selector */
+    #unique {
+      font-weight: bold;
+      color: darkgreen;
+    }
+
+    /* Attribute selector */
+    input[type="text"] {
+      border: 2px solid red;
+    }
+
+    /* Pseudo-classes */
+    li:first-child {
+      color: red;
+    }
+
+    li:last-child {
+      color: blue;
+    }
+
+    li:nth-child(2) {
+      font-style: italic;
+    }
+
+    li:nth-child(odd) {
+      background-color: #f0f0f0;
+    }
+
+    li:nth-child(even) {
+      background-color: #d0f0d0;
+    }
+
+    /* Descendant selector */
+    .box p {
+      color: purple;
+    }
+
+    /* Child selector */
+    .box > span {
+      color: orange;
+    }
+
+    /* Hover effect */
+    button:hover {
+      background-color: lightblue;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome</h1>
+
+  <div class="box">
+    <p>This is a paragraph inside .box</p>
+    <span>This span is a direct child of .box</span>
+  </div>
+
+  <p class="highlight">This paragraph has a class</p>
+  <p id="unique">This paragraph has an ID</p>
+
+  <ul>
+    <li>Item 1</li> <!-- first-child & odd -->
+    <li>Item 2</li> <!-- nth-child(2) & even -->
+    <li>Item 3</li> <!-- odd -->
+    <li>Item 4</li> <!-- even -->
+    <li>Item 5</li> <!-- last-child & odd -->
+  </ul>
+
+  <input type="text" placeholder="Text input">
+  <input type="password" placeholder="Password input">
+
+  <br><br>
+  <button>Hover Me</button>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //Example 1
+
+        let array=['Nayan',88,666,34,'Mahalle','Aditya',778];
+            let ans=array.filter((value)=>{
+                if(typeof(value)=='string')
+                    {
+                        return true;
+                    }
+                else
+                     {
+                         return false;
+                     }
+            });
+
+                console.log(ans);
+
+        //Example 2
+
+        let array2=[1,2,3,4,5,5,6,7,8,9,10];
+        let newArray=array2.filter(function oddEven(number){
+            if(number%2==0)
+                return true;
+
+            else    
+                return false;
+
+        });
+
+            console.log(newArray);
+
+    </script>
+</body>
+</html>

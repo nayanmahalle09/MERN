@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>With Clear</title>
+    <style>
+        img {
+            /* float: left; */
+            width: 150px;
+            margin-right: 10px;
+        }
+        p.clearfix {
+             clear: both; /*Ensures the paragraph appears below the floated image */
+        }
+    </style>
+</head>
+<body>
+    <img src="img3.jpeg" alt="Image">
+    <p class="clearfix">Now, this text starts below the image instead of wrapping around it, making the layout cleaner and more structured.</p>
+</body>
+</html>

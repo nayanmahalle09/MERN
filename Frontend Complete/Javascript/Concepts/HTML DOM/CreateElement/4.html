@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div1">
+        I am div1
+    </div>
+
+    <div class="div2">
+        I am div2
+    </div>
+
+    <script>
+        let newElement = document.createElement("div"); // create a new div
+        newElement.innerHTML = "<p>This is my new Element</p>"; // add paragraph inside new div
+
+        let newTag = document.getElementsByClassName("div2")[0]; // select div2
+        newTag.appendChild(newElement); // append new div inside div2
+
+        console.log(newTag);
+    </script>
+</body>
+</html>

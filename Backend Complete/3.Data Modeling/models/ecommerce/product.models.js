@@ -1,0 +1,46 @@
+import mongoose from "mongoose";
+import { Category } from "./category.models";
+
+const productSchema=mongoose.Schema({
+    description:{
+        type:String,
+        required:true,
+    },
+
+    name:{
+        type:String,
+        required:true
+    },
+
+    price:{
+        type:Number,
+        required:true,
+        default:0
+    },
+
+    productImage:{
+        type:String,
+        required:true
+    },
+    
+    stock:{
+        type:Number,
+        default:0
+    },
+
+    category:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Category",
+        required:true
+    },
+
+    owner:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User",
+        required:true
+    }
+
+},{timestamps:true})
+
+
+export const Product=mongoose.model("Product",productSchema)

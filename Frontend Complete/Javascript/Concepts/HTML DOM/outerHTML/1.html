@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="mydiv">
+        <p>
+            Hello
+        </p>
+
+        <section>
+            I am the section
+        </section>
+    </div>
+
+<script>
+    let ans1=document.getElementById("mydiv");
+    console.log("This is the display of innerHTML",ans1.innerHTML);
+    console.log("This is the display of outerHTML"," " ,ans1.outerHTML);
+//Here we can see that innerHTML do not display the element we used it displays what inside our Element and not Element itself
+
+//While outerHTMl also displays the elemet we used
+    ans1.innerHTML="<p> I am the set of InnerHTML </p>";
+    console.log(ans1);
+</script>
+</body>
+</html>

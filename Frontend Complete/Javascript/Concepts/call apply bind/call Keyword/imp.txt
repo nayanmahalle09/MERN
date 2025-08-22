@@ -1,0 +1,5 @@
+1. It sets the value of this
+
+2.It immediately invokes the function,Unlike .bind() which returns a new function, .call() runs it right away.
+
+3. Used in constructor inheritance

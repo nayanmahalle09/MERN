@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+   var obj={name:"Piyush"};
+
+   function sayHello(age){
+    this.age=age;
+    return `Hello ${this.name} is ${this.age}  years old`
+   };
+
+   console.log(sayHello.call(obj,24));
+
+   console.log(obj);
+
+   //🔍 Breakdown:
+// 1. What is call doing?
+// sayHello.call(obj, 24) means:
+
+// Call the sayHello function.
+
+// Set the value of this inside sayHello to obj.
+
+// Pass the argument 24 as age.
+
+// So inside sayHello, the this keyword now refers to obj.
+
+
+// 2.Inside sayHello()
+
+// this.age = age;
+
+//  Since this is obj, this line becomes:
+
+//  obj.age = 24;
+
+//  ✅ So yes, you're absolutely correct: a new property age gets added to obj.
+
+    </script>
+</body>
+</html>

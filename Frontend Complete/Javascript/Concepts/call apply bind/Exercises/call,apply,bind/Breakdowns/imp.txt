@@ -1,0 +1,34 @@
+array.push()
+🔹 What it does:
+Modifies the original array by adding elements to the end.
+
+Returns the new length of the array.
+
+Method	Behavior
+
+arr.push(array)	Adds the whole array as one element
+arr.push(...array)	Adds each element of the array separately
+
+🟩 If you push a primitive or object:
+
+✅ Adds the item as a single element, at the next index.
+
+✅ Works the same for numbers, strings, objects, etc.
+
+push(...array) spreads manually like concat
+
+
+
+
+
+array.concat()
+
+🔹 What it does:
+Returns a new array by merging the original array and new elements.
+
+Does not change the original array.
+
+It add the elements individually
+
+concat() always spreads elements of the array you concat:
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .box1{
+        background-color: aqua;
+        width: 200px;
+        height: 200px;
+    }
+
+    .box2{
+        background-color: rgb(14, 94, 199);
+        width: 200px;
+        height: 200px;
+        transition: background-color 1s ease-in-out, transform 0.3s ease-in-out;
+
+    }
+
+    .box1:hover{
+        transform: scale(1.2);
+    }
+
+    .box2:hover{
+        transform: scale(1.2);
+        background-color: antiquewhite;
+    }
+
+</style>
+<body>
+    <div class="container">
+    <h1>This is without transition here we use only transform</h1>
+    <div class="box1">
+        This is The Box
+    </div>
+
+    <h1>This is with transition</h1>
+    <div class="box2">
+        This is The Box 
+    </div>
+    </div>
+</body>
+</html>

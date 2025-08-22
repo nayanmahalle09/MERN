@@ -1,0 +1,27 @@
+How is this possible?
+  JavaScript provides built-in shortcut methods for creating promises:
+
+    ✅ Promise.resolve(value)
+    It creates a promise that is already resolved with the given value.
+
+  It's just a shorter way of writing:
+
+    const p = new Promise((resolve, reject) => {
+    resolve("something");
+    });
+
+
+    ❌ Promise.reject(reason)
+    Creates a promise that is already rejected with the given reason.
+
+ It's a shorter version of:
+
+    const p = new Promise((resolve, reject) => {
+    reject("some error");
+ });
+
+
+
+❌ Do NOT use Promise.resolve() or Promise.reject() when:
+1. You need to do real asynchronous work
+2.You need control over when to resolve/reject

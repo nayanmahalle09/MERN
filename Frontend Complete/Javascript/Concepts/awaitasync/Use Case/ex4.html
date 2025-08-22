@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Measurement (Async/Await)</title>
+</head>
+<body>
+    <script>
+         
+        async function fetchUser() {
+            return new Promise((resolve) => {  
+                setTimeout(() => {
+                    console.log("User fetched");
+                    resolve();  
+                }, 3000);
+            });
+        }
+
+        async function fetchPosts() {
+            return new Promise((resolve) => {  
+                setTimeout(() => {
+                    console.log("Posts fetched");
+                    resolve();  
+                }, 1000);
+            });
+        }
+
+        async function fetchComments() {
+            return new Promise((resolve) => { 
+                setTimeout(() => {
+                    console.log("Comments fetched");
+                    resolve();  
+                }, 5000);
+            });
+        }
+
+       let t1=performance.now();
+        async function executeTasks() {
+            await Promise.all([fetchUser(), fetchPosts(), fetchComments()]);
+            console.log("All tasks completed!");
+            let t2=performance.now();
+            console.log("Execution Time:",(t2-t1),"ms");
+        }
+
+        executeTasks(); 
+
+    </script>
+</body>
+</html>

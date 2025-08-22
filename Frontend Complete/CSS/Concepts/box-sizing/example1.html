@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Box Sizing Comparison</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      gap: 40px;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      padding: 20px;
+      border: 5px solid black;
+      background-color: lightgray;
+      font-weight: bold;
+      margin: 20px;
+    }
+
+    .content-box {
+      box-sizing: content-box;
+      border-color: red;
+    }
+
+    .border-box {
+      box-sizing: border-box;
+      border-color: green;
+    }
+
+    p.note {
+      font-size: 14px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Box Sizing: content-box vs border-box</h1>
+
+  <div class="container">
+    <div class="box content-box">
+      Content-Box (Default)
+    </div>
+
+    <div class="box border-box">
+      Border-Box
+    </div>
+  </div>
+
+  <br/>
+  <p class="note">
+    🔴 <strong>content-box:</strong> Total size = width + padding + border<br/>
+    ✅ <strong>border-box:</strong> Total size = fixed width, padding and border included
+  </p>
+
+</body>
+</html>

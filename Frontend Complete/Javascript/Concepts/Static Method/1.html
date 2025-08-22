@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Calculator{
+          
+                    static add(num1,num2){
+                         return num1+num2;
+                    }
+
+            }
+
+            const addition1=new Calculator();
+            console.log(Calculator.add(2,9));
+            console.log(addition1.add(2,9));
+
+            //addition1.add(2, 9) — ❌ Throws an error because static methods belong to the class itself, not the object.
+    </script>
+</body>
+</html>

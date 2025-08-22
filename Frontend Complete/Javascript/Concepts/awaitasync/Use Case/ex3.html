@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+       async function fetchUser() {
+            return new Promise(resolve=>{
+                setTimeout(()=>{
+                    console.log("User fetched")
+                    resolve()
+                },3000)
+            })
+        
+       }
+
+
+       async function fetchPosts() {
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    console.log("Posts Fetched")
+                    resolve()
+                },1000)
+            })
+        
+       }
+
+
+        async function fetchComments() {
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    console.log("Comments Fetched")
+                    resolve()
+                },1000)
+            })
+        
+       }
+
+       function executeTasks(){
+          return Promise.resolve()
+          console.log("I am in execute Tasks")
+            
+       }
+
+      executeTasks()
+  .then(() => fetchUser())
+  .then(() => fetchPosts())
+  .then(() => fetchComments());
+
+
+//   //executeTasks()
+//   .then(fetchUser)
+//   .then(fetchPosts)
+//   .then(fetchComments);
+
+
+//This do not work because
+// .then(fetchUser())
+// You executed the function immediately, and .then() got the resolved promise — not the function. So the chaining didn’t wait.
+
+
+      
+
+       
+     
+    </script>
+</body>
+</html>

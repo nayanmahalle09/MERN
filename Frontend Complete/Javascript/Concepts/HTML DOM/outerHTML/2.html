@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="div1">
+        <p>Hello</p>
+        <section>
+            I am section 
+        </section>
+    </div>
+<script>
+//Difference in innerHTML and outerHTML
+    let ans1=document.getElementById("div1");
+    console.log("Display Of outerHTML",ans1.outerHTML);
+
+    ans1.outerHTML="<p id='newElement'> I am the set of outer HTML </p>"
+
+
+// innerHTML	outerHTML
+
+// What you replace	
+// Only the inside content (the children)	
+// The entire element itself (including the element you're pointing at)
+
+// Reference after setting?	✅
+//  Still pointing to the same element	
+// ❌ The old element is destroyed and a new element is created
+
+// Need to create new reference?	
+// ❌ No need	
+// ✅ Yes, because the original element is gone
+
+    
+    let newAns=document.getElementById("newElement");
+    console.log("Updated outerHTML:",newAns.outerHTML);
+    console.log(newAns);
+
+// We have seen in 1.html when we set 
+</script>
+</body>
+</html>

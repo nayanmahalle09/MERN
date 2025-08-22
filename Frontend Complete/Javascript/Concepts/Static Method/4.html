@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Parent class
+class Product {
+    static generalDiscount() {
+        return "Flat 5% discount for all products!";
+    }
+}
+
+// Child class
+class Electronics extends Product {
+    static electronicsDiscount() {
+        return "Extra 10% off on electronics!";
+    }
+}
+
+// Another child class
+class Clothing extends Product {
+    static clothingDiscount() {
+        return "Extra 15% off on clothing!";
+    }
+}
+
+// Using it:
+
+console.log(Electronics.generalDiscount()); // ✅ Inherited static method from Product
+console.log(Electronics.electronicsDiscount()); // ✅ Own static method
+
+console.log(Clothing.generalDiscount());    // ✅ Inherited static method from Product
+console.log(Clothing.clothingDiscount());   // ✅ Own static method
+
+// But objects can't use static methods:
+
+const laptop = new Electronics();
+console.log(laptop.generalDiscount());  // ❌ Error
+
+
+//Electronics and Clothing classes inherit the static method generalDiscount() from Product.
+
+// You can call Electronics.generalDiscount() and Clothing.generalDiscount() directly on the classes.
+
+// You cannot call static methods on objects like laptop.generalDiscount().
+
+//Static methods = useful when you want class-level operations instead of object-specific behavior.
+
+
+    </script>
+</body>
+</html>

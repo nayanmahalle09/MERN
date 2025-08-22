@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //When we copy variable its value is copied
+        let x="anil";
+        let y=x;
+        y="sidhu"
+        console.log(y);
+        console.log(x);
+
+        //When we copy object its meomry location(refernce) is copied not value
+
+
+        let obj1={name:"peter"};
+        let obj2=obj1;
+        obj2.name="bruce";
+        console.log(obj2);
+        console.log(obj1);
+    </script>
+</body>
+</html>

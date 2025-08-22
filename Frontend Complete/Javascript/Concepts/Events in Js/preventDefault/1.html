@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Change href Example</title>
+</head>
+<body>
+  <a href="http://www.google.com" id="anchor">Click here to Navigate</a>
+
+  <script>
+    let ans = document.getElementById("anchor");
+
+    function avoid(event) {
+      event.preventDefault();  // First stop the default behavior
+      ans.href = "https://openai.com";  // 🔥 Change the href dynamically
+      ans.textContent = "Now this goes to OpenAI!";  // (optional) Change the text too
+
+      // If you want, you can also allow navigation after href change:
+      window.location.href = ans.href;
+    }
+
+    ans.addEventListener("click", avoid);
+  </script>
+</body>
+</html>

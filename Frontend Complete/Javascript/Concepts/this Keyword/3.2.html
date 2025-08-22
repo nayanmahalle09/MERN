@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      let object={
+        name:"Nayan",
+        getDetails(){
+         return arrow=()=>{
+            console.log(this.name)
+          }
+          arrow()
+        }
+      }
+
+     object.getDetails()
+     console.log(object.getDetails)
+    </script>
+</body>
+</html>
+
+<!-- Once you hit a return, the function stops executing.
+Any code after return is ignored — it's called dead code.
+So writing arrow() after return has no effect. -->

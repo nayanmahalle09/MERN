@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let promise=new Promise((resolve,reject)=>{
+            let success=false;
+            if(success)
+            {
+                resolve("Promise is Fullfilled")
+            }
+            else
+            {
+                reject("Promise is Rejected");
+            }
+
+        });
+            promise.then((message)=>{
+                console.log("Then Message is:" +message)
+            });
+
+            promise.catch((error)=>{
+                console.log("Catch Message is:" +error)
+            });
+
+       
+    </script>
+</body>
+</html>

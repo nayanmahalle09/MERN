@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+            gap: 10px ;
+            border: 2px solid black;
+            height: 500px;
+            flex-wrap: wrap;
+            /* justify-content: center;
+            align-items: center; */
+            align-content: space-evenly;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: rgb(48, 54, 73);
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+            margin-left: 80px;
+            
+        }
+    </style>
+
+    <div class="parent">
+        <div class="box">BOX1</div>
+        <div class="box">BOX2</div>
+        <div class="box">BOX3</div>
+        <div class="box">BOX4</div>
+    </div>
+</body>
+</html>

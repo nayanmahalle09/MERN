@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    //Without Functions Common Way
+
+        let array=[10,20,30,40,50];
+        let length=array.length;
+        let sum=0;
+        for(let index=0;index<length;index++){
+            sum=sum+array[index];
+        };
+
+        console.log(sum);
+
+    //Traverse through Array using Function
+
+    let array2=[10,20,30,40,50];
+
+    function getSum(array2){
+        let length2=array2.length;
+        let sum=0;
+    
+        for(let index2=0;index2<length2;index2++){
+            sum=sum+array2[index2];
+        }
+
+        return sum;
+    }
+
+    let totalSum=getSum(array2);
+    console.log(totalSum);
+
+    
+    </script>
+</body>
+</html>

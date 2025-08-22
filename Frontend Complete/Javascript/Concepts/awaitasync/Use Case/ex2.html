@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+
+        async function fetchUser() {
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    console.log("User Fetched");
+                    resolve();
+                },3000)
+            })   
+            }
+
+        async function fetchPosts() {
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    console.log("Posts fetched");
+                    resolve();
+                },1000)
+            })
+        }
+        async function fetchComments() {
+            return new Promise((resolve)=>{
+                setTimeout(() => {
+                    console.log("Comments Fetched..")
+                    resolve();
+                }, 5000);
+            })
+            
+        }
+        
+        async function executeTasks() {
+            let t1=performance.now();
+
+            await fetchComments();
+            await fetchUser();
+            await fetchPosts();
+
+            console.log("All tasks is completed");
+            let t2=performance.now();
+            console.log("Execution Time:",(t2-t1));
+
+        }
+
+        executeTasks();
+
+        console.log("Nayan");
+
+
+ //await only blocks inside the async function where it's written!
+
+// Outside executeTasks(), other synchronous code would run normally. (if you had any after executeTasks() call)
+
+// But inside executeTasks(), it will wait for fetchComments() to finish before starting fetchUser(), and so on.
+
+// await fetchComments(); → It waits 2 seconds (because of setTimeout)
+// 👉 Only after comments are fetched, next line runs.
+
+// await fetchUser(); → It waits 3 seconds.
+
+// await fetchPosts(); → It waits 1 second.
+
+// Finally console.log("All tasks is completed"); gets printed.
+
+// So "All tasks completed" prints only after all awaited Promises finish sequentially.
+    </script>
+</body>
+</html>

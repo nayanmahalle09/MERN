@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Person(name, age) {
+    this.name = name;
+    this.age = age;
+}
+
+// Define method on prototype
+Person.prototype.getDetails = function() {  
+    return `${this.name} is ${this.age} years old.`;
+};
+
+
+const person1 = new Person("Nayan", 23);
+const person2 = new Person("Piyush", 25);
+
+console.log(person1.getDetails === person2.getDetails); // ✅ true (Shared function)
+console.log(person1.getDetails());
+console.log(person2.getDetails());
+console.log(person1.__proto__);
+
+    </script>
+</body>
+</html>

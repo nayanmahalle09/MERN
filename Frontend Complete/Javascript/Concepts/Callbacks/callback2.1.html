@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fetchData(callback){
+            setTimeout(()=>{
+                console.log("Data is fetched...")
+                callback();
+            },2000);
+
+            // callback(); If we will write it here then Data is processing first will execute because it is outside setTimeout Asynchronous function.....Since it is inside it will wait untill the setTimeout Completes and then executes.
+        };
+
+        function processData(){
+            console.log("Data is processing...")
+        };
+
+        fetchData(processData);
+    </script>
+</body>
+</html>
+
+
+
+<!-- What is happening here?
+1.You define a function called fetchData that takes a callback function as an argument.
+
+2.Inside fetchData, there's a setTimeout which:
+
+Waits for 2 seconds
+
+Then logs "Data is fetched..."
+
+Then calls the callback, which is processData()
+
+3.You define the processData() function, which logs "Data is processing...".
+
+4.You then call fetchData(processData), so:
+
+fetchData runs
+
+setTimeout sets a timer for 2 seconds (non-blocking)
+
+After 2 seconds, the callback() is invoked, i.e., processData() is called -->
+
